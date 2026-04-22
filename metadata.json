@@ -1,0 +1,14 @@
+{
+  "name": "NEXUS — The Intelligent Field Diary",
+  "description": "A hyper-intelligent, fully customizable digital diary and workspace for field agents. Features AI insights, custom section building, and glassmorphic design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered data analysis",
+    "Offline-first custom CRM",
+    "Voice-to-entry recording",
+    "Advanced reminders system"
+  ]
+}
